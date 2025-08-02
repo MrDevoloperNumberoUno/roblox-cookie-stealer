@@ -1,0 +1,1 @@
+To download make sure you turn off real time protection then download it and move it to your exclusions list and then the cookie you enter will automaticly be copied to your clipboard and then your ready
